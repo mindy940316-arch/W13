@@ -3,21 +3,21 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>來店打卡分享文產生器 - 毛小孩咖啡店</title>
+  <title>來店打卡分享文產生器 - 薯條貪吃鬼</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet">
   <style>
     :root {
-      --primary: #52796f;
-      --primary-dark: #354f52;
-      --secondary: #84a98c;
-      --bg: #f6f8f5;
+      --primary: #8b7ab8;
+      --primary-dark: #5e4b8b;
+      --secondary: #a899d6;
+      --bg: #f7f5fb;
       --card-bg: #ffffff;
-      --text-main: #2f3e46;
-      --text-muted: #52635d;
-      --border: #dce5de;
-      --shadow: 0 8px 24px rgba(47, 62, 70, 0.08);
+      --text-main: #342e46;
+      --text-muted: #635b78;
+      --border: #e3dcf0;
+      --shadow: 0 8px 24px rgba(52, 46, 70, 0.08);
       --radius: 18px;
     }
 
@@ -39,7 +39,7 @@
     }
 
     header {
-      background: linear-gradient(135deg, #eef4ef 0%, #e1ece3 100%);
+      background: linear-gradient(135deg, #f2eef9 0%, #e7dff4 100%);
       padding: 36px 0 28px;
       border-bottom: 2px dashed #b7cbbd;
       margin-bottom: 32px;
@@ -168,6 +168,7 @@
   <header>
     <div class="container">
       <a href="index.html" class="back-btn">← 回首頁</a>
+      <a href="member.html" class="back-btn" style="margin-left: 8px;">🐾 會員專區</a>
       <h1>✍️ 來店打卡分享文產生器</h1>
       <p class="subtitle">填一填毛孩的名字與餐點，一鍵產生可愛的 IG / FB 打卡文案</p>
     </div>
@@ -214,10 +215,10 @@
       const food = document.getElementById('food').value;
       const mood = document.getElementById('mood').value.trim() || '環境超舒服，鮮食也吃得超開心！';
 
-      const text = `今天帶 ${petName} 來「毛小孩咖啡店」約會啦！🌿🐾\n` +
+      const text = `今天帶 ${petName} 來「薯條貪吃鬼」約會啦！🍟🐾\n` +
                    `點了店裡招牌的「${food}」，${petName} 一口接一口吃光光～\n` +
                    `${mood}\n\n` +
-                   `#毛小孩咖啡店 #寵物友善咖啡廳 #毛孩鮮食 #寵物日常`;
+                   `#薯條貪吃鬼 #寵物簡餐館 #毛孩鮮食 #寵物日常`;
 
       document.getElementById('output').value = text;
       document.getElementById('copy-msg').textContent = '';
